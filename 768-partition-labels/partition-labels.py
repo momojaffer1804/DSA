@@ -17,4 +17,4 @@ class Solution:
                 size = 0
         return res
 
-        
+# create a hashmap to count for last index of a character and then we iterate through s while increasing the size and update end to the max of the last index of the distinct c that we get and partition when i == end and append size to res
