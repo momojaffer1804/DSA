@@ -1,4 +1,4 @@
--- Write your PostgreSQL query statement below
-Select * from Cinema
-where description != 'boring' and id % 2 != 0
-order by rating desc;
+# Write your MySQL query statement below
+SELECT * FROM Cinema
+WHERE (id%2 !=0) and description != "boring"
+ORDER BY rating DESC
