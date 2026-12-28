@@ -1,11 +1,6 @@
--- Write your PostgreSQL query statement below
-
-SELECT project_id,
-       ROUND(SUM(experience_years)::numeric / COUNT(project_id), 2) AS average_years
-FROM (
-    SELECT p.project_id, p.employee_id, e.experience_years
-    FROM Project p
-    LEFT JOIN Employee e
-    ON p.employee_id = e.employee_id
-) AS new
-GROUP BY project_id;
+# Write your MySQL query statement below
+SELECT Project.project_id , ROUND(AVG(Employee.experience_years),2) as average_years
+FROM Project
+LEFT JOIN Employee
+On Project.employee_id = Employee.employee_id
+GROUP BY Project.project_id
